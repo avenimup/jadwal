@@ -1,0 +1,182 @@
+/* Import Google Fonts untuk tampilan yang lebih modern/profesional */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&family=Open+Sans:wght@300;400;600&display=swap');
+
+/* General Body and Container */
+body {
+    font-family: 'Roboto', sans-serif; /* Font modern dan bersih */
+    background-color: #e0f2f7; /* Biru pastel sangat muda sebagai background */
+    color: #334e68; /* Warna teks biru gelap lembut */
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    line-height: 1.6;
+}
+
+.container {
+    background-color: #ffffff; /* Putih bersih */
+    padding: 30px;
+    border-radius: 12px; 
+    box-shadow: 0 6px 15px rgba(52, 152, 219, 0.15); /* Bayangan biru lembut */
+    width: 90%;
+    max-width: 800px;
+    border: 1px solid #bbdefb; /* Border biru lembut */
+}
+
+/* Headings */
+h1 {
+    font-family: 'Open Sans', sans-serif; 
+    color: #2196f3; /* Biru sedang */
+    text-align: center;
+    margin-bottom: 35px;
+    font-size: 2.5em;
+    text-shadow: 1px 1px 2px rgba(33, 150, 243, 0.1); 
+    display: flex; 
+    align-items: center;
+    justify-content: center;
+}
+
+h1 .icon {
+    margin: 0 10px;
+    font-size: 0.9em; 
+    color: #42a5f5; 
+}
+
+h2 {
+    font-family: 'Open Sans', sans-serif;
+    color: #1976d2; /* Biru lebih gelap untuk sub-judul */
+    border-bottom: 2px solid #90caf9; /* Garis solid biru */
+    padding-bottom: 8px;
+    margin-top: 30px;
+    font-size: 1.6em;
+}
+
+/* Today's Schedule Section */
+#hari-ini {
+    padding: 20px;
+    background-color: #e3f2fd; /* Biru sangat muda untuk background section */
+    border: 1px solid #90caf9; 
+    border-radius: 10px;
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+#nama-hari {
+    color: #1e88e5; /* Biru lebih kuat untuk nama hari */
+    font-weight: bold;
+    font-size: 1.4em;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+#jadwal-hari-ini p {
+    background-color: #ffffff; /* Putih bersih */
+    padding: 12px;
+    border-left: 5px solid #64b5f6; /* Garis biru */
+    margin: 8px 0;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(33, 150, 243, 0.08); 
+    font-style: italic;
+    color: #42a5f5; /* Warna biru untuk kegiatan */
+}
+
+/* Horizontal Rule */
+hr {
+    border: none;
+    border-top: 1px solid #bbdefb; 
+    margin: 40px 0;
+}
+
+/* Form Input Styling */
+.input-group {
+    margin-bottom: 15px;
+}
+.input-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #1976d2; 
+}
+.input-group input, .input-group select {
+    width: 98%;
+    padding: 10px;
+    border: 1px solid #90caf9; 
+    border-radius: 5px;
+    background-color: #fff;
+    font-family: 'Roboto', sans-serif;
+    color: #334e68;
+}
+#btn-tambah-jadwal {
+    background-color: #64b5f6; /* Biru sedang untuk tombol */
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    font-family: 'Open Sans', sans-serif;
+    font-weight: bold;
+}
+#btn-tambah-jadwal:hover {
+    background-color: #42a5f5; /* Biru lebih gelap saat hover */
+}
+
+/* Table Styling */
+#tabel-jadwal {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background-color: #ffffff;
+    border: 1px solid #bbdefb;
+    border-radius: 8px;
+    overflow: hidden; 
+}
+
+#tabel-jadwal th, #tabel-jadwal td {
+    border: 1px solid #e3f2fd; 
+    padding: 12px;
+    text-align: left;
+}
+
+#tabel-jadwal th {
+    background-color: #42a5f5; /* Biru sedang untuk header */
+    color: white;
+    text-transform: uppercase;
+    font-size: 0.9em;
+    letter-spacing: 0.5px;
+    font-weight: normal;
+}
+
+#tabel-jadwal tr:nth-child(even) {
+    background-color: #f7fcff; /* Biru sangat muda bergantian */
+}
+
+#tabel-jadwal tr:hover {
+    background-color: #e1f5fe; /* Biru lebih gelap saat hover */
+}
+
+/* Highlight row for today */
+.highlight-hari {
+    background-color: #fffde7 !important; /* Kuning pastel lembut (untuk kontras) */
+    font-weight: bold;
+    color: #1976d2; /* Warna teks biru lebih gelap */
+}
+
+/* Styling untuk tombol hapus */
+#tabel-jadwal button {
+    background: #ef5350 !important; /* Merah untuk hapus */
+    color: white;
+    border: none;
+    padding: 5px 8px;
+    border-radius: 3px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+#tabel-jadwal button:hover {
+    background: #d32f2f !important;
+}
+
+/* Styling untuk teks yang dicoret (selesai) */
+tr[style*="text-decoration: line-through"] {
+    color: #757575; /* Abu-abu lembut */
+}

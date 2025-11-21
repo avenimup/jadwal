@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jadwal Kegiatan Mingguan Interaktif</title>
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1><span class="icon">🗓️</span> Jadwal Kegiatan Mingguan <i class="fas fa-calendar-alt icon"></i></h1>
+
+        <div id="form-tambah-jadwal">
+            <h2>➕ Tambah Jadwal Baru</h2>
+            <div class="input-group">
+                <label for="input-hari">Hari:</label>
+                <select id="input-hari">
+                    </select>
+            </div>
+            <div class="input-group">
+                <label for="input-waktu">Waktu (Contoh: 08:00 - 10:00):</label>
+                <input type="text" id="input-waktu">
+            </div>
+            <div class="input-group">
+                <label for="input-kegiatan">Kegiatan/Pelajaran:</label>
+                <input type="text" id="input-kegiatan">
+            </div>
+            <button id="btn-tambah-jadwal">Simpan Jadwal</button>
+        </div>
+        
+        <hr>
+
+        <div id="hari-ini">
+            <h2>Hari Ini: <span id="nama-hari"></span></h2>
+            <div id="jadwal-hari-ini">
+                <p>Memuat jadwal...</p>
+            </div>
+        </div>
+        
+        <hr>
+
+        <h2>Semua Jadwal</h2>
+        <table id="tabel-jadwal">
+            <thead>
+                <tr>
+                    <th>Hari</th>
+                    <th>Waktu</th>
+                    <th>Kegiatan/Pelajaran</th>
+                    <th>Status</th>
+                    <th>Aksi</th>
+                </tr>
+            </thead>
+            <tbody>
+                </tbody>
+        </table>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
